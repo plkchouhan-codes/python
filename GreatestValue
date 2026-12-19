@@ -1,0 +1,20 @@
+a = int(input("Enter First Value :"))
+b = int(input("Enter Second Value :"))
+c = int(input("Enter Third Value :"))
+
+if a > b and a > c:
+    print("A is greatest :",a)
+elif b > a and b > c:
+    print("B is greatest :",b)
+elif c > a and c > b:
+    print("C is greatest :",c)
+elif a == b and a == c:
+    print("All are equal a:",a,"\tb:",b,"\t:c",c)
+elif a == b:
+    print("A & B are equal a:",a,"\tb:",b)
+elif b == c:
+    print("B & C are equal b:",b,"\tc:",c)
+else:
+    print("A & C are equal a:",a,"\tc:",c)
+
+print("End of program")
